@@ -1,0 +1,12 @@
+application:
+  name: dbgate
+  pods:
+  - name: app
+    image: dbgate/dbgate:latest
+    path: /
+    servicePorts:
+    - 3000
+    volumes:
+    - name: dbgate-data
+      mountPath: /root/.dbgate
+      size: 2Gi
